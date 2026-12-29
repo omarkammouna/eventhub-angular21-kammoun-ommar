@@ -1,0 +1,16 @@
+@if (event) {
+  <h1>{{ event.title }}</h1>
+  <img [src]="event.imageUrl" [alt]="event.title" />
+  <p>{{ event.description }}</p>
+  <ul>
+    <li>Category: {{ event.category }}</li>
+    <li>Date: {{ event.date | date: 'fullDate' }}</li>
+    <li>Place: {{ event.place }}</li>
+    <li>Price: {{ event.price | currency: 'EUR' }}</li>
+  </ul>
+} @else {
+  <h1>Event not found</h1>
+  <p>This event does not exist.</p>
+}
+
+<a routerLink="/events">Back to events</a>

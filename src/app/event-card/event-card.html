@@ -1,0 +1,13 @@
+<img [src]="event().imageUrl" [alt]="event().title" />
+<h2>{{ event().title }}</h2>
+<p>{{ event().category | uppercase }}</p>
+<p>{{ event().date | date }} - {{ event().price | currency: 'EUR' }}</p>
+
+<button type="button" [class.active]="isFavorite()" (click)="favoriteClick.emit()">
+  @if (isFavorite()) {
+    Remove from favorites
+  } @else {
+    Add to favorites
+  }
+</button>
+<a [routerLink]="['/events', event().id]">View details</a>

@@ -1,0 +1,23 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #134e4a;
+  color: white;
+}
+
+strong {
+  font-size: 1.4rem;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;
+  color: white;
+  text-decoration: none;
+}
+
+nav a.active {
+  border-bottom: 3px solid #fbbf24;
+}
